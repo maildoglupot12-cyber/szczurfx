@@ -1,8 +1,9 @@
 # Szczur FX (Fabric 1.21.4, mod kliencki)
 
-Klawisz **K** otwiera menu. Ustawienia zapisują się w `config/szczurfx.json`.
+Klawisz **K** otwiera menu (zakładki: Efekty, Dźwięki, Kosmetyki, Kolor, z podglądem postaci). Ustawienia zapisują się w `config/szczurfx.json`.
 
-- Efekty skoku: kręgi pod nogami, spirala, płomienie, serca, nutki, chmurka
+- Niebieski animowany piorun przy zabiciu + napis ZABITO na ekranie
+- Efekty skoku: kręgi pod nogami, spirala, płomienie, serca, nutki, chmurka, elektryczny krąg
 - Efekty krytyka i zabicia: gwiazdki, iskry, totem, dusze, fajerwerki, kolorowy wybuch...
 - Dźwięki krytyka i zabicia (14 opcji, dźwięki z gry)
 - Kosmetyki: uszy szczura, aureola, korona, ogon szczura, serek na plecach
