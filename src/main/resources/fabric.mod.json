@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "szczurfx",
+  "version": "${version}",
+  "name": "Szczur FX",
+  "description": "Kosmetyki, efekty skoku, krytyka i zabicia oraz dzwieki PvP.",
+  "authors": ["Szczury"],
+  "environment": "client",
+  "entrypoints": { "client": ["pl.szczury.szczurfx.SzczurFxClient"] },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
